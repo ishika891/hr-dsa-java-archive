@@ -73,7 +73,7 @@ The first element greater than `4` is `6` at index `4`.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T00:57:11.212Z  
+**Submitted:** 2026-12-06T00:59:54.634Z  
 
 ```java
  static int upperBound(int[] nums, int x) {
@@ -84,15 +84,15 @@ The first element greater than `4` is `6` at index `4`.
      while(i<=j){
          int mid=i+(j-i)/2;
          
-          if(nums[mid]<x){
+          if(nums[mid]>x){
              ans=mid;
-             i=mid+1;
+            j=mid-1;
          }
          else{
-             j=mid-1;
+            i=mid+1;
          }
      }
-     return ans+1;
+     return ans;
  }
 ```
 
