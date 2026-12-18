@@ -27,7 +27,7 @@ $T$ lines, each containing an integer that denotes the number of squares of maxi
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-18T15:08:27.302Z  
+**Submitted:** 2026-12-18T15:09:35.150Z  
 
 ```java
 import java.io.*;
