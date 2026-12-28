@@ -17,11 +17,15 @@ class Result {
 
     public static String superReducedString(String s) {
     // Write your code here
+    int flag=1;
+    while(flag==1){
+        flag=0;
     for(char ch='a';ch<='z';ch++){
         String st=""+ch+ch;
         while(s.contains(st)){
         s=s.replace(st,"");
-    }}
+        flag=1;
+    }}}
     if(s.isEmpty()){return "Empty String";}
 return s;
     }
